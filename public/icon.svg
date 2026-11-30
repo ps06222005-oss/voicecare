@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0D9488"/>
+  <!-- Outer sound waves -->
+  <path d="M126 196C106 232 106 280 126 316" stroke="#CCFBF1" stroke-width="20" stroke-linecap="round"/>
+  <path d="M386 196C406 232 406 280 386 316" stroke="#CCFBF1" stroke-width="20" stroke-linecap="round"/>
+  <path d="M84 162C56 220 56 292 84 350" stroke="#5EEAD4" stroke-width="18" stroke-linecap="round"/>
+  <path d="M428 162C456 220 456 292 428 350" stroke="#5EEAD4" stroke-width="18" stroke-linecap="round"/>
+  <!-- Microphone body -->
+  <rect x="192" y="108" width="128" height="206" rx="64" fill="#FFFFFF"/>
+  <!-- Healthcare cross inside microphone -->
+  <rect x="242" y="164" width="28" height="92" rx="7" fill="#0D9488"/>
+  <rect x="210" y="196" width="92" height="28" rx="7" fill="#0D9488"/>
+  <!-- Microphone cradle & stand -->
+  <path d="M156 254C156 309.228 200.772 354 256 354C311.228 354 356 309.228 356 254" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+  <line x1="256" y1="354" x2="256" y2="404" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+  <line x1="204" y1="404" x2="308" y2="404" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+</svg>

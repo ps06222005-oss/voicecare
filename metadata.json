@@ -1,0 +1,6 @@
+{
+  "name": "VoiceCare",
+  "description": "Your Voice. Your Medicines. Your Care. A voice-first accessible medication management PWA supporting English, Hindi, and Hinglish.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
